@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result</title>
+</head>
+<body>
+
+    <h2>Student Registration Details</h2>
+
+    <p id="result"></p>
+
+    <script>
+
+        let data = new URLSearchParams(window.location.search);
+
+        document.getElementById("result").innerHTML =
+            "Student Name: " + data.get("sname") + "<br><br>" +
+            "Phone Number: " + data.get("Phoneno.") + "<br><br>"+
+            "Age: " + data.get("age") + "<br><br>" +
+            "Gender: " + data.get("gender") + "<br><br>" +
+            "Current Standard: " + data.getAll("year").join(", ") + "<br><br>" +
+            "Enrollment Number: " + data.get("enrollment") + "<br><br>";
+
+    </script>
+
+</body>
+</html>
